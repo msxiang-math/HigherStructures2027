@@ -5,6 +5,17 @@
     <base href="..">
     <link rel="shortcut icon" type="image/png" href="assets/favicon.png"/>
     <link rel="stylesheet" type="text/css" media="all" href="assets/main.css"/>
+    <style>
+        table.schedule{width:900px; border-collapse:collapse; margin:12px auto 24px auto;}
+        table.schedule th, table.schedule td{border:1px solid #c9c9c9; padding:4px 8px; text-align:left; vertical-align:top;}
+        table.schedule th{background:#efefef; font-weight:bold; white-space:nowrap;}
+        table.schedule td.time{white-space:nowrap; font-weight:bold;}
+        table.schedule td.special{text-align:center; color:#52739e; font-style:italic;}
+        p.schedule-note{margin-top:0px;}
+    </style>
+    <script type="text/javascript" async
+        src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=default">
+    </script>
     <meta name="description" content="Conference Template">
     <meta name="resource-type" content="document">
     <meta name="distribution" content="global">
@@ -30,7 +41,7 @@
                 <a title="Conference Home Page" href=".">Home</a>
             </td>
              <td class="navigation">
-              <a class="current" title ="Abstracts" href="Abstracts">Program</a> 
+              <a class="current" title ="Program" href="Abstracts">Program</a> 
             </td>
              <td class="navigation">
                 <a title="Participants" href="Participants">Participants</a>
